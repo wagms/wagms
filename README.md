@@ -52,4 +52,4 @@ Parte do que desenvolvo nas minhas empresas é de código privado, por isso nem 
 
 - LinkedIn: [linkedin.com/in/wagnergomes07](https://www.linkedin.com/in/wagnergomes07)
 - E-mail: [wagnergomesjunior45@gmail.com](mailto:wagnergomesjunior45@gmail.com)
-- Telefone e WhatsApp: [(62) 9 8189-6043](https://wa.me/5562981896043)
+- Telefone e WhatsApp: [(62) 9 8482-3596](https://wa.me/5562984823596)
