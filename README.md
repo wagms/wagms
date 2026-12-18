@@ -1,4 +1,4 @@
-# Olá, eu sou o Wagner 👋
+# Olá, eu sou o Wagner!
 
 **Engenharia de Software | Gestor de IA & Automação**
 
